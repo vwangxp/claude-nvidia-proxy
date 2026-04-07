@@ -1,0 +1,5 @@
+{
+  "nvidia_url": "https://integrate.api.nvidia.com/v1/chat/completions",
+  "nvidia_key": "nvapi-api-key",
+  "server_api_key": "local"
+}

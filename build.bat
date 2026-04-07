@@ -6,7 +6,7 @@ echo.
 
 REM Build optimized binary
 echo [1/2] Building optimized binary...
-go build -trimpath -ldflags "-s -w -buildid=" -o proxy.exe .
+go build -trimpath -ldflags "-s -w -buildid=" -o proxy.exe cmd/proxy/main.go
 if errorlevel 1 (
     echo Build failed!
     exit /b 1
